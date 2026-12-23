@@ -148,6 +148,4 @@ class SpellCheckerTest {
 
 		assertEquals("hallo", word);
 	}
-
-
 }
